@@ -35,7 +35,7 @@ dotnet add package Cirreum.Runtime.Storage
 Add storage services to your host application builder:
 
 ```csharp
-using Microsoft.AspNetCore.Hosting;
+using Cirreum.Runtime;
 
 var builder = WebApplication.CreateBuilder(args);
 

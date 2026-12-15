@@ -32,7 +32,7 @@ dotnet pack Cirreum.Runtime.Storage.slnx --configuration Release
 
 - **Service Provider Pattern**: The project uses `RegisterServiceProvider<>` to register storage providers with their settings and health check options
 - **Marker Pattern**: Uses internal marker types to prevent duplicate service registrations
-- **Extension Methods**: All configuration is done through extension methods in the `Microsoft.AspNetCore.Hosting` namespace
+- **Extension Methods**: All configuration is done through extension methods in the `Cirreum.Runtime` namespace
 
 ### Dependencies
 

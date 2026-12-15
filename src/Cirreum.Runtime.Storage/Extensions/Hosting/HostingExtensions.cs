@@ -1,4 +1,4 @@
-﻿namespace Microsoft.AspNetCore.Hosting;
+﻿namespace Cirreum.Runtime;
 
 using Cirreum.Storage;
 using Cirreum.Storage.Configuration;
