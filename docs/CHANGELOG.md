@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Updated
+
+- Updated `Cirreum.Storage.Azure` to 1.1.8, which accepts a blob service URL as the connection
+  value. Identity-based authentication configured this way previously failed at startup.
+
 ## [2.0.0] - 2026-12-14
 
 ### Breaking
